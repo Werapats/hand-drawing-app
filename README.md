@@ -21,7 +21,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Demo
 
-The Vercel demo deployment is in progress.
+[Live demo](https://hand-drawing-app-saves-projects-8fdd97d0.vercel.app/)
 
 ## Author
 
